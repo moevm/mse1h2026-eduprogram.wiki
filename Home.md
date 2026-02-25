@@ -1,1 +1,1 @@
-Welcome to the mse1h2026-eduprogram wiki!
+# EduProgram - Анализатор образовательных программ
