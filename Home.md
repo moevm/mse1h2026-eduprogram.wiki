@@ -134,9 +134,11 @@ EduProgram автоматизирует процесс анализа, пред�
 4. Если пользователь с таким логином уже существует, то произойдет ошибки и регистрация не будет завершена
 
 Форма регистрации:
-<img width="444" height="577" alt="screenshot_1777983866" src="https://github.com/user-attachments/assets/537e0cdd-0eb1-44e6-a83e-6344f5263b26" />
+
+<img width="418" height="492" alt="screenshot_1777983915" src="https://github.com/user-attachments/assets/c35ce7a5-515e-4e21-8ee6-d2874730237c" />
 
 Главная страцница после успешного завершения регистрации:
+
 <img width="1300" height="735" alt="screenshot_1777983703" src="https://github.com/user-attachments/assets/94344241-f161-499e-9b0e-1e86899848db" />
 
 Форма регистрации, если произошла ошибка (пользователь с таким логином уже существует):
