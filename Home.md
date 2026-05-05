@@ -140,7 +140,7 @@ EduProgram автоматизирует процесс анализа, пред�
 <img width="1880" height="735" alt="screenshot_1777983703" src="https://github.com/user-attachments/assets/94344241-f161-499e-9b0e-1e86899848db" />
 
 Форма регистрации, если произошла ошибка (пользователь с таким логином уже существует):
-<img width="1879" height="785" alt="screenshot_1777983774" src="https://github.com/user-attachments/assets/01a6b5ed-8497-4db7-85b5-229d9e179c49" />
+<img width="444" height="577" alt="screenshot_1777983866" src="https://github.com/user-attachments/assets/2a8d8ca4-84e4-43af-804e-da5e760baa4f" />
 
 
 ## 8.2 Просмотр программы нескольких вузов
